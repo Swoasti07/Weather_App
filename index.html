@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="md:bg-[url(image.jpg)] md:bg-cover bg-[url(mobile_image.jpeg)] bg-cover">
+    <h1 class="mt-5 text-blue-800 font-semibold underline decoration-wavy text-2xl md:text-5xl flex justify-center border-r-4">Know the Weather of your desired location</h1>
+    <div class="flex justify-center mt-50">
+        <input class="p-3 hover:cursor-pointer border-gray-600 font-bold bg-gray-300" id="cityinput" type="text" placeholder="Enter city name : ">
+        <button class="p-1.5 ml-2.5 border-b-slate-600 bg-amber-300 hover:cursor-pointer hover:bg-amber-400 hover:border-black" id="searchbutton">Search</button>
+    </div>
+
+     <div class="flex flex-col items-center space-y-4 text-lg font-medium mt-2">
+        <h3 id="city-name">Location</h3>
+        <h6 id="city-time">Date & Time</h6>
+        <p id="city-temp">Temperature</p>
+    </div>
+
+    <button id="getLocation"></button>
+    <script src="script.js"></script>
+</body>
+</html>
